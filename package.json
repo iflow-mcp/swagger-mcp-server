@@ -1,5 +1,5 @@
 {
-  "name": "swagger-mcp-server",
+  "name": "@iflow-mcp/swagger-mcp-server",
   "version": "1.0.0",
   "description": "MCP Server for exploring Swagger/OpenAPI specifications",
   "main": "build/index.js",
